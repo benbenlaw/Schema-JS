@@ -131,8 +131,13 @@ dependencies {
     //Better Tooltips
     implementation("curse.maven:better-advanced-tooltips-1637623:8568911")
     //LTXI
-    implementation("curse.maven:ltx-industries-1075456:9316472")
-    implementation("curse.maven:limacore-1075362:9243387")
+    implementation("curse.maven:ltx-industries-1075456:10398196")
+    implementation("curse.maven:limacore-1075362:10314262")
+    //FTB Pack Companion
+    implementation("curse.maven:ftb-pack-companion-693963:9463989")
+    //FTB Materials
+    implementation("curse.maven:ftb-materials-1124942:9088226")
+
 
 }
 

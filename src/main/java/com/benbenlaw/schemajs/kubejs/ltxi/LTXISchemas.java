@@ -68,10 +68,9 @@ public interface LTXISchemas {
     RecipeSchema GEO_SYNTHESIS = itemMachine();
     RecipeSchema GRINDING = itemMachine();
     RecipeSchema MIXING = itemMachine();
-    RecipeSchema PRESSING = itemMachine();
+    RecipeSchema PRESSING = new RecipeSchema(itemResults(), optItemInputs(), optFluidInputs(), craftTime(), mode());
     RecipeSchema SIEVING = itemMachine();
 
-    /** Every list is optional, so KubeJS needs the no-argument form declared explicitly: chemical_reacting().fluidInputs(...) */
     static RecipeSchema chemicalReacting() {
         RecipeKey<List<RecipeFluidInput>> fluidIn = optFluidInputs();
         RecipeKey<List<RecipeItemInput>> itemIn = optItemInputs();
